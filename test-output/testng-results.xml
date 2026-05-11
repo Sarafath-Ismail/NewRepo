@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-10T20:42:07 AST" name="Suite" finished-at="2026-05-10T20:43:00 AST" duration-ms="52574">
+    <groups>
+      <group name="regression">
+        <method signature="AdminUserTest.userAbletoRegister()[pri:0, instance:testScript.AdminUserTest@126253fd]" name="userAbletoRegister" class="testScript.AdminUserTest"/>
+        <method signature="HomeTest.verifyIfUserAbletoLogout()[pri:0, instance:testScript.HomeTest@6e2829c7]" name="verifyIfUserAbletoLogout" class="testScript.HomeTest"/>
+        <method signature="ManageCategoryTest.userAbletoManageCategory()[pri:0, instance:testScript.ManageCategoryTest@5c86a017]" name="userAbletoManageCategory" class="testScript.ManageCategoryTest"/>
+        <method signature="ManageContactTest.updateContactbyUser()[pri:0, instance:testScript.ManageContactTest@475c9c31]" name="updateContactbyUser" class="testScript.ManageContactTest"/>
+        <method signature="ManageFooterTest.userAbleToManageFooter()[pri:0, instance:testScript.ManageFooterTest@5c7bfdc1]" name="userAbleToManageFooter" class="testScript.ManageFooterTest"/>
+        <method signature="ManageNewsTest.userAbletoEnterNews()[pri:0, instance:testScript.ManageNewsTest@7eecb5b8]" name="userAbletoEnterNews" class="testScript.ManageNewsTest"/>
+        <method signature="LoginTest.verifyUserAbletoLoginwithValidCredintials()[pri:1, instance:testScript.LoginTest@57db2b13]" name="verifyUserAbletoLoginwithValidCredintials" class="testScript.LoginTest"/>
+        <method signature="LoginTest.verifyUserAbletoLoginInvalidCredentialsSet1()[pri:2, instance:testScript.LoginTest@57db2b13]" name="verifyUserAbletoLoginInvalidCredentialsSet1" class="testScript.LoginTest"/>
+        <method signature="LoginTest.vverifyUserAbletoLoginInvalidCredentialsSet2()[pri:3, instance:testScript.LoginTest@57db2b13]" name="vverifyUserAbletoLoginInvalidCredentialsSet2" class="testScript.LoginTest"/>
+        <method signature="LoginTest.verifyUserAbletoLoginInvalidCredentialsSet3()[pri:4, instance:testScript.LoginTest@57db2b13]" name="verifyUserAbletoLoginInvalidCredentialsSet3" class="testScript.LoginTest"/>
+        <method signature="LoginTest.verifyUserAbletoLoginInvalidCredentialsSet4()[pri:5, instance:testScript.LoginTest@57db2b13]" name="verifyUserAbletoLoginInvalidCredentialsSet4" class="testScript.LoginTest"/>
+      </group> <!-- regression -->
+    </groups>
+    <test started-at="2026-05-10T20:42:07 AST" name="Test" finished-at="2026-05-10T20:43:00 AST" duration-ms="52574">
+      <class name="testScript.ManageContactTest">
+        <test-method is-config="true" signature="broswerInitialization()[pri:0, instance:testScript.ManageContactTest@475c9c31]" started-at="2026-05-10T20:42:34 AST" name="broswerInitialization" finished-at="2026-05-10T20:42:36 AST" duration-ms="2354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerInitialization -->
+        <test-method signature="updateContactbyUser()[pri:0, instance:testScript.ManageContactTest@475c9c31]" started-at="2026-05-10T20:42:36 AST" name="updateContactbyUser" finished-at="2026-05-10T20:42:38 AST" duration-ms="2090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateContactbyUser -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.ManageContactTest@475c9c31]" started-at="2026-05-10T20:42:38 AST" name="browserQuit" finished-at="2026-05-10T20:42:38 AST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=updateContactbyUser status=SUCCESS method=ManageContactTest.updateContactbyUser()[pri:0, instance:testScript.ManageContactTest@475c9c31] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.ManageContactTest -->
+      <class name="testScript.LoginTest">
+        <test-method is-config="true" signature="broswerInitialization()[pri:0, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:20 AST" name="broswerInitialization" finished-at="2026-05-10T20:42:22 AST" duration-ms="2196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerInitialization -->
+        <test-method signature="verifyUserAbletoLoginwithValidCredintials()[pri:1, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:22 AST" name="verifyUserAbletoLoginwithValidCredintials" finished-at="2026-05-10T20:42:23 AST" duration-ms="1293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserAbletoLoginwithValidCredintials -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:23 AST" name="browserQuit" finished-at="2026-05-10T20:42:23 AST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserAbletoLoginwithValidCredintials status=SUCCESS method=LoginTest.verifyUserAbletoLoginwithValidCredintials()[pri:1, instance:testScript.LoginTest@57db2b13] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+        <test-method is-config="true" signature="broswerInitialization()[pri:0, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:23 AST" name="broswerInitialization" finished-at="2026-05-10T20:42:26 AST" duration-ms="2434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerInitialization -->
+        <test-method signature="verifyUserAbletoLoginInvalidCredentialsSet1()[pri:2, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:26 AST" name="verifyUserAbletoLoginInvalidCredentialsSet1" finished-at="2026-05-10T20:42:26 AST" duration-ms="300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserAbletoLoginInvalidCredentialsSet1 -->
+        <test-method is-config="true" signature="broswerInitialization()[pri:0, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:26 AST" name="broswerInitialization" finished-at="2026-05-10T20:42:28 AST" duration-ms="2192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerInitialization -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:26 AST" name="browserQuit" finished-at="2026-05-10T20:42:26 AST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserAbletoLoginInvalidCredentialsSet1 status=SUCCESS method=LoginTest.verifyUserAbletoLoginInvalidCredentialsSet1()[pri:2, instance:testScript.LoginTest@57db2b13] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+        <test-method signature="vverifyUserAbletoLoginInvalidCredentialsSet2()[pri:3, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:28 AST" name="vverifyUserAbletoLoginInvalidCredentialsSet2" finished-at="2026-05-10T20:42:29 AST" duration-ms="301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- vverifyUserAbletoLoginInvalidCredentialsSet2 -->
+        <test-method is-config="true" signature="broswerInitialization()[pri:0, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:29 AST" name="broswerInitialization" finished-at="2026-05-10T20:42:31 AST" duration-ms="2364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerInitialization -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:29 AST" name="browserQuit" finished-at="2026-05-10T20:42:29 AST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=vverifyUserAbletoLoginInvalidCredentialsSet2 status=SUCCESS method=LoginTest.vverifyUserAbletoLoginInvalidCredentialsSet2()[pri:3, instance:testScript.LoginTest@57db2b13] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+        <test-method signature="verifyUserAbletoLoginInvalidCredentialsSet3()[pri:4, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:31 AST" name="verifyUserAbletoLoginInvalidCredentialsSet3" finished-at="2026-05-10T20:42:31 AST" duration-ms="306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserAbletoLoginInvalidCredentialsSet3 -->
+        <test-method is-config="true" signature="broswerInitialization()[pri:0, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:31 AST" name="broswerInitialization" finished-at="2026-05-10T20:42:33 AST" duration-ms="1960" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerInitialization -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:31 AST" name="browserQuit" finished-at="2026-05-10T20:42:31 AST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserAbletoLoginInvalidCredentialsSet3 status=SUCCESS method=LoginTest.verifyUserAbletoLoginInvalidCredentialsSet3()[pri:4, instance:testScript.LoginTest@57db2b13] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+        <test-method signature="verifyUserAbletoLoginInvalidCredentialsSet4()[pri:5, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:33 AST" name="verifyUserAbletoLoginInvalidCredentialsSet4" finished-at="2026-05-10T20:42:34 AST" duration-ms="324" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserAbletoLoginInvalidCredentialsSet4 -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@57db2b13]" started-at="2026-05-10T20:42:34 AST" name="browserQuit" finished-at="2026-05-10T20:42:34 AST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserAbletoLoginInvalidCredentialsSet4 status=SUCCESS method=LoginTest.verifyUserAbletoLoginInvalidCredentialsSet4()[pri:5, instance:testScript.LoginTest@57db2b13] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.LoginTest -->
+      <class name="testScript.ManageCategoryTest">
+        <test-method is-config="true" signature="broswerInitialization()[pri:0, instance:testScript.ManageCategoryTest@5c86a017]" started-at="2026-05-10T20:42:38 AST" name="broswerInitialization" finished-at="2026-05-10T20:42:40 AST" duration-ms="2196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerInitialization -->
+        <test-method signature="userAbletoManageCategory()[pri:0, instance:testScript.ManageCategoryTest@5c86a017]" started-at="2026-05-10T20:42:40 AST" name="userAbletoManageCategory" finished-at="2026-05-10T20:42:55 AST" duration-ms="15135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userAbletoManageCategory -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.ManageCategoryTest@5c86a017]" started-at="2026-05-10T20:42:55 AST" name="browserQuit" finished-at="2026-05-10T20:42:55 AST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=userAbletoManageCategory status=SUCCESS method=ManageCategoryTest.userAbletoManageCategory()[pri:0, instance:testScript.ManageCategoryTest@5c86a017] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.ManageCategoryTest -->
+      <class name="testScript.ManageNewsTest">
+        <test-method is-config="true" signature="broswerInitialization()[pri:0, instance:testScript.ManageNewsTest@7eecb5b8]" started-at="2026-05-10T20:42:12 AST" name="broswerInitialization" finished-at="2026-05-10T20:42:14 AST" duration-ms="2325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerInitialization -->
+        <test-method signature="userAbletoEnterNews()[pri:0, instance:testScript.ManageNewsTest@7eecb5b8]" started-at="2026-05-10T20:42:14 AST" name="userAbletoEnterNews" finished-at="2026-05-10T20:42:16 AST" duration-ms="1726" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userAbletoEnterNews -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.ManageNewsTest@7eecb5b8]" started-at="2026-05-10T20:42:16 AST" name="browserQuit" finished-at="2026-05-10T20:42:16 AST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=userAbletoEnterNews status=SUCCESS method=ManageNewsTest.userAbletoEnterNews()[pri:0, instance:testScript.ManageNewsTest@7eecb5b8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.ManageNewsTest -->
+      <class name="testScript.HomeTest">
+        <test-method is-config="true" signature="broswerInitialization()[pri:0, instance:testScript.HomeTest@6e2829c7]" started-at="2026-05-10T20:42:07 AST" name="broswerInitialization" finished-at="2026-05-10T20:42:10 AST" duration-ms="3274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerInitialization -->
+        <test-method signature="verifyIfUserAbletoLogout()[pri:0, instance:testScript.HomeTest@6e2829c7]" started-at="2026-05-10T20:42:10 AST" name="verifyIfUserAbletoLogout" finished-at="2026-05-10T20:42:12 AST" duration-ms="1434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyIfUserAbletoLogout -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.HomeTest@6e2829c7]" started-at="2026-05-10T20:42:12 AST" name="browserQuit" finished-at="2026-05-10T20:42:12 AST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyIfUserAbletoLogout status=SUCCESS method=HomeTest.verifyIfUserAbletoLogout()[pri:0, instance:testScript.HomeTest@6e2829c7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.HomeTest -->
+      <class name="testScript.AdminUserTest">
+        <test-method is-config="true" signature="broswerInitialization()[pri:0, instance:testScript.AdminUserTest@126253fd]" started-at="2026-05-10T20:42:16 AST" name="broswerInitialization" finished-at="2026-05-10T20:42:18 AST" duration-ms="2468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerInitialization -->
+        <test-method signature="userAbletoRegister()[pri:0, instance:testScript.AdminUserTest@126253fd]" started-at="2026-05-10T20:42:18 AST" name="userAbletoRegister" description="Test Case for User Registration in Admin Page" finished-at="2026-05-10T20:42:20 AST" duration-ms="1716" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userAbletoRegister -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.AdminUserTest@126253fd]" started-at="2026-05-10T20:42:20 AST" name="browserQuit" finished-at="2026-05-10T20:42:20 AST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=userAbletoRegister status=SUCCESS method=AdminUserTest.userAbletoRegister()[pri:0, instance:testScript.AdminUserTest@126253fd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.AdminUserTest -->
+      <class name="testScript.ManageFooterTest">
+        <test-method is-config="true" signature="broswerInitialization()[pri:0, instance:testScript.ManageFooterTest@5c7bfdc1]" started-at="2026-05-10T20:42:55 AST" name="broswerInitialization" finished-at="2026-05-10T20:42:58 AST" duration-ms="2461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerInitialization -->
+        <test-method signature="userAbleToManageFooter()[pri:0, instance:testScript.ManageFooterTest@5c7bfdc1]" started-at="2026-05-10T20:42:58 AST" name="userAbleToManageFooter" finished-at="2026-05-10T20:43:00 AST" duration-ms="1695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userAbleToManageFooter -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.ManageFooterTest@5c7bfdc1]" started-at="2026-05-10T20:43:00 AST" name="browserQuit" finished-at="2026-05-10T20:43:00 AST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=userAbleToManageFooter status=SUCCESS method=ManageFooterTest.userAbleToManageFooter()[pri:0, instance:testScript.ManageFooterTest@5c7bfdc1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.ManageFooterTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
