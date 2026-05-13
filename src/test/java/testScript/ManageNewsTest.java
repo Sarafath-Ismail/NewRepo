@@ -10,7 +10,7 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.testng.Assert;
 import org.testng.annotations.Test;
-
+import retry.Retry;
 import pages.HomePage;
 import pages.LoginPage;
 import pages.ManageNewsPage;

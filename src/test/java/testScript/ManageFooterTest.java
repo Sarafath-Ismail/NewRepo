@@ -6,7 +6,7 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import com.github.javafaker.Faker;
-
+import retry.Retry;
 import pages.LoginPage;
 import pages.ManageFooterPage;
 import utilities.ExcelUtility;
